@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WASM Video Annotator Demo</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        background: #0b0f14;
+        color: #e6f7ff;
+      }
+      .card {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px;
+        background: #121822;
+        border: 1px solid #1d2a3a;
+        border-radius: 12px;
+      }
+      h1 { margin: 0 0 12px; font-weight: 600; }
+      p { margin: 0 0 20px; color: #b6c8da; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>WASM WebGL Video Annotator</h1>
+      <p>Overlay annotations from JSON using Rust + WebGL.</p>
+      <video-annotator
+        src="tears-of-steel-battle-clip-medium.mp4"
+        annotations="annotations.sample.json"
+      ></video-annotator>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

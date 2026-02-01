@@ -1,0 +1,21 @@
+[
+  {
+    "start": 0.5,
+    "end": 2.5,
+    "label": "Intro highlight",
+    "rect": { "x": 0.1, "y": 0.2, "w": 0.35, "h": 0.25 },
+    "color": [0.2, 0.9, 0.6, 0.35]
+  },
+  {
+    "start": 3.0,
+    "end": 6.0,
+    "label": "Focus area",
+    "rect": { "x": 0.55, "y": 0.15, "w": 0.3, "h": 0.3 },
+    "color": [0.9, 0.4, 0.2, 0.35]
+  },
+  {
+    "start": 7.0,
+    "end": 9.5,
+    "label": "Outro"
+  }
+]

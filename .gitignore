@@ -1,0 +1,6 @@
+/target/
+/web/pkg/
+/web/*.mp4
+
+# OS/editor
+.DS_Store

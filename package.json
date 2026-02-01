@@ -1,0 +1,9 @@
+{
+  "name": "webgl-wasm-video-annotator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:wasm": "wasm-pack build --target web --out-dir web/pkg",
+    "dev": "python3 -m http.server 8080"
+  }
+}
